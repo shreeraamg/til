@@ -9,6 +9,7 @@ public class MissingNumber {
         System.out.println(missingNumber(new int[]{0}));                         // 1
     }
 
+    // Gauss Formula
     static int missingNumber(int[] nums) {
         int actualSum = 0;
         for (int i : nums) {
@@ -18,5 +19,14 @@ public class MissingNumber {
         int expectedSum = nums.length * (nums.length + 1) / 2;
 
         return expectedSum - actualSum;
+    }
+
+    // Bit Manipulation using XOR
+    static int missingNumberXor(int[] nums) {
+        int result = nums.length;
+        for (int i = 0; i < nums.length; i++) {
+            result ^= i ^ nums[i];
+        }
+        return result;
     }
 }
