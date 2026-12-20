@@ -18,7 +18,7 @@
 **Day 4 — Single-Pass Counting & Bit Manipulation**
 
 - [Max Consecutive Ones](notes/arrays/max-consecutive-ones.md)
-- Single Number *(revisit Missing Number with XOR here)*
+- [Single Number](notes/arrays/single-number.md)
 
 **Day 5 — Prefix Sum & Hash Map Basics**
 
